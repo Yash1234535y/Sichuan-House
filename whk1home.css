@@ -1,0 +1,37 @@
+#bg-video{
+    position: fixed;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.history{
+    position: relative;
+    top: 150px;
+    text-align: center;
+    color: white;
+    font-family: Arial, sans-serif;
+    background-color: none;
+    opacity: 100%;
+    padding-top: 20px;
+    margin-left: 300px;
+    margin-right: 300px;
+    font-size: 150%;
+}
+.t1{
+    position: relative;
+    top: 150px;
+    text-align: left;
+    color: white;
+    font-family: Arial, sans-serif;
+    background-color: none;
+    opacity: 100%;
+    padding-top: 20px;
+    margin-left: 300px;
+    margin-right: 300px;
+    font-size: 150%;
+    
+    
+}
+
